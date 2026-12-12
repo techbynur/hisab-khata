@@ -4,6 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>হিসাব খাতা</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="theme-color" content="#1d4ed8">
 <meta name="claude:search" content="মাসিক আয়-ব্যয়ের হিসাব রাখার অ্যাপ। আয় ও খরচ যোগ করা, খাতভিত্তিক বাজেট ঠিক করা এবং মাসের সারাংশ দেখা যায়। Bangla monthly income and expense budget tracker.">
 <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
@@ -152,5 +156,6 @@ try{
   ready=true;status('হিসাব এই ফোন বা কম্পিউটারের ব্রাউজারে সেভ হবে।');render();
 }catch(e){status('সেভ করা হিসাব পড়া যায়নি।')}
 </script>
+<script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js')</script>
 </body>
 </html>
